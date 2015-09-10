@@ -12,3 +12,4 @@
   - Push first commit
 - [ ] Tests generated Xcode project in CI, see [this .travis.yml](https://github.com/google/protobuf/blob/master/.travis.yml)
 - [ ] Playground
+- [ ] Changelog template
