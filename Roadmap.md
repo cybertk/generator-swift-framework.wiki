@@ -1,12 +1,13 @@
 - [ ] UITests support
 - [ ] Lint with [JavaScript Standard Style](http://standardjs.com/)
-- [ ] Deeper Travis Integration including
-  - Create travis project
-  - Provisioning travis env
-  - Show user first build result
-  - Ask for cert passphrase
-  - Slack notification
-  - Continue publish to cocoapods on git tag
+- Deeper Travis Integration including
+  - [ ] Create travis project
+  - [ ] Provisioning travis env
+  - [ ] Show user first build result
+  - [ ] Ask for cert passphrase
+  - [ ] Slack notification
+  - [ ] Continue publish to CocoaPods on git tag
+  - [ ] Build Matrix to run tests on each OS and Device Model
 - [ ] Deeper GitHub Integration including
   - Create project
   - Push first commit
