@@ -16,3 +16,4 @@
 - [ ] Changelog template
 - [ ] Gitlab CI support with `.gitlab-ci.yml`
 - [ ] Icons for Example
+- [ ] coveralls.io integration
