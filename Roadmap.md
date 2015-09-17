@@ -17,3 +17,4 @@
 - [ ] Gitlab CI support with `.gitlab-ci.yml`
 - [ ] Icons for Example
 - [ ] coveralls.io integration
+- [ ] Generated projects badges and examples like [generator-angular-fullstack](https://github.com/DaftMonk/generator-angular-fullstack)
